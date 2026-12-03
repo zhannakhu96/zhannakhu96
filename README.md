@@ -17,4 +17,4 @@ I'm a tech enthusiast who loves building things from scratch. Recently, I tend t
 
 ---
 
-Looking for a IT-job position or a scientific.
+Looking for a IT-job position or a PhD/scientific-related job position. Will be glad for your feedback! 
